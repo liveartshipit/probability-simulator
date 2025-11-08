@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-background: 0 0% 100%;
+    --color-foreground: 210 22% 17%;
+    --color-primary: 210 80% 45%;
+    --color-primary-foreground: 0 0% 100%;
+    --color-secondary: 204 70% 58%;
+    --color-secondary-foreground: 0 0% 100%;
+    --color-tertiary: 14 82% 61%;
+    --color-tertiary-foreground: 0 0% 100%;
+    --color-neutral: 0 0% 98%;
+    --color-neutral-foreground: 210 22% 17%;
+    --color-success: 150 60% 40%;
+    --color-success-foreground: 0 0% 100%;
+    --color-warning: 35 90% 50%;
+    --color-warning-foreground: 0 0% 100%;
+    --color-muted: 0 0% 94%;
+    --color-muted-foreground: 0 0% 40%;
+    --color-accent: 0 0% 94%;
+    --color-accent-foreground: 210 22% 17%;
+    --color-border: 0 0% 88%;
+    --color-input: 0 0% 88%;
+    --color-ring: 210 80% 45%;
+    --color-card: 0 0% 100%;
+    --color-card-foreground: 210 22% 17%;
+    --color-popover: 0 0% 100%;
+    --color-popover-foreground: 210 22% 17%;
+    --color-destructive: 0 84% 60%;
+    --color-destructive-foreground: 0 0% 100%;
+    
+    --font-sans: "Inter", sans-serif;
+    --font-mono: "JetBrains Mono", monospace;
+    --font-heading: "Poppins", sans-serif;
+    
+    --radius-lg: 12px;
+    --radius-md: 8px;
+    --radius-sm: 4px;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html,
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    @apply text-foreground;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
